@@ -7,9 +7,10 @@
 
 # Help 
 
+![image](https://github.com/user-attachments/assets/36cdae2a-45ed-4097-a6f3-80eb12c5a336)
+
 ![image](https://github.com/user-attachments/assets/4b6a96ce-6e80-42d5-b950-ee3bf494d215)
 
-![image](https://github.com/user-attachments/assets/36cdae2a-45ed-4097-a6f3-80eb12c5a336)
 
 ![image](https://github.com/user-attachments/assets/5329081c-a507-4705-87bd-fa9295c5b1a9)
 
